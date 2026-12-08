@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/cd3e010428d864c7675ca732e229103633683c2c/docs/assets/app-icon.png" width="120" height="120" alt="GazeKeep" />
+  <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/app-icon.png" width="120" height="120" alt="GazeKeep" />
 
 # GazeKeep 注视保亮
 
 [![GitHub stars](https://img.shields.io/github/stars/IceTeacher/GazeKeep)](https://github.com/IceTeacher/GazeKeep)
 [![GitHub release](https://img.shields.io/github/v/release/IceTeacher/GazeKeep?include_prereleases&color=14795e)](https://github.com/IceTeacher/GazeKeep/releases)
 [![Website](https://img.shields.io/badge/官网-gazekeep.rainafter.cn-14795e)](https://gazekeep.rainafter.cn)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/LICENSE)
-[![English README](https://img.shields.io/badge/README-English-blue)](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/README_en.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/LICENSE)
+[![English README](https://img.shields.io/badge/README-English-blue)](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/README_en.md)
 
-[🌐 官方网站](https://gazekeep.rainafter.cn) &nbsp;|&nbsp; [📥 下载最新 APK](https://github.com/IceTeacher/GazeKeep/releases/latest) &nbsp;|&nbsp; [💬 问题反馈](https://github.com/IceTeacher/GazeKeep/issues/24) &nbsp;|&nbsp; [📖 English README](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/README_en.md)
+[🌐 官方网站](https://gazekeep.rainafter.cn) &nbsp;|&nbsp; [📥 下载最新 APK](https://github.com/IceTeacher/GazeKeep/releases/latest) &nbsp;|&nbsp; [💬 问题反馈](https://github.com/IceTeacher/GazeKeep/issues/24) &nbsp;|&nbsp; [📖 English README](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/README_en.md)
 
 </div>
 
@@ -47,11 +47,13 @@
 
 > 💡 建议前往本应用的[官方网站](https://gazekeep.rainafter.cn)，进行高保真、可交互的界面预览和功能体验。
 
-|                                         主页状态                                          |                                        参数设置                                        |
-| :---------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------: |
-|  <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/cd3e010428d864c7675ca732e229103633683c2c/docs/assets/screenshot-home.png" width="320" alt="主页运行状态与环境概览" />   | <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/cd3e010428d864c7675ca732e229103633683c2c/docs/assets/screenshot-settings.png" width="320" alt="检测与保护参数设置" /> |
-|                                       **工作后端**                                        |                                      **应用列表**                                      |
-| <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/cd3e010428d864c7675ca732e229103633683c2c/docs/assets/screenshot-backend.png" width="320" alt="三种工作后端与自动选择" /> | <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/cd3e010428d864c7675ca732e229103633683c2c/docs/assets/screenshot-apps.png" width="320" alt="白名单与黑名单应用选择" /> |
+|                                                  主页状态                                                  |                                        参数设置                                        |
+| :--------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------: |
+| <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/screenshot-home.png" width="320" alt="主页运行状态与环境概览（三个后端均已就绪）" /> | <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/screenshot-settings.png" width="320" alt="检测与保护参数设置" /> |
+|                                                **工作后端**                                                |                                      **应用列表**                                      |
+|         <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/screenshot-backend.png" width="320" alt="三种工作后端与自动选择" />          | <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/screenshot-apps.png" width="320" alt="白名单与黑名单应用选择" /> |
+|                                                **运行诊断**                                                |                                      **隐私声明**                                      |
+|      <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/screenshot-diagnostics.png" width="320" alt="运行诊断与环境、后端检查" />       | <img src="https://raw.githubusercontent.com/IceTeacher/GazeKeep/58f10e3ea6364595859901fb39434d7e511b4400/docs/assets/screenshot-privacy.png" width="320" alt="隐私声明与安全边界" />  |
 
 ## 下载与安装
 
@@ -83,7 +85,7 @@ GazeKeep 依赖常驻服务在熄屏倒计时阶段准时唤醒，被系统冻�
 - **其他 ROM**：通常需要在多任务界面锁定 GazeKeep，并在系统设置里允许自启动、后台运行，具体入口因机型而异（尚未逐一实测）。
 - **无障碍开关是灰色的**：Android 13 起，不是从应用商店安装的 APK 需要先在系统「应用信息」页右上角菜单里「允许受限制的设置」，再回到无障碍设置开启。
 
-更多排查见[产品与使用说明](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/product.md#安装启用与故障排查)。
+更多排查见[产品与使用说明](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/product.md#安装启用与故障排查)。
 
 ## 三种工作后端
 
@@ -125,21 +127,25 @@ GazeKeep 不常开相机，而是跟着系统的熄屏倒计时走：
 
 ### 低功耗的几个细节
 
-- 连续两次确认注视后，下一轮会把提前量缩短 3 秒（最少 4 秒）、最多只采 2 帧，持续阅读时开相机的时间更短。
+- 连续两次确认注视后，下一轮会把提前量缩短 3 秒（最少 4 秒）并进入稳态单帧快判（首帧即确认注视时立即结束并释放前摄；首帧未通过时自动回退标准 3 帧 2 票），持续阅读时开相机的时间更短。
 - 连续两次因为太暗没看清、且环境光低于 3 lux 时，后续检测直接跳过、不开相机；环境变亮后自动恢复。
 - 传感器只在其他门控都通过后打开约 1 秒内的读取窗口，读到即关；息屏时立即注销。
 - Shizuku 后端息屏时暂停读取系统电源状态，其他应用自己保持亮屏（例如播放视频）时降低读取频率。
-- 在 Xiaomi 12 Pro 上实测，从开始采样到拿到第一帧约 0.4 秒，整次采样约 0.6～0.9 秒。
+- 在 Xiaomi 12 Pro 上实测，稳态单帧快判从开始采样到结束约 0.45 秒（常规双帧约 0.6～0.9 秒）。
 
 ## 参数调优建议
 
-| 设置项       | 默认值       | 建议                                                                            |
-| :----------- | :----------- | :------------------------------------------------------------------------------ |
-| 检测提前量   | 8 秒         | 可选 5 秒、8 秒或自定义 0～60 秒。相机启动慢、系统降亮过程很短的机型，适当调大  |
-| 灵敏度       | 标准         | 「标准」要求正脸且睁眼；戴反光眼镜、睁眼识别不稳时可改「宽松」，只要求正脸      |
-| 单次最长保亮 | 30 分钟      | 建议保留，作为睡着、忘关等极端情况下的兜底；可自定义或设为无限制                |
-| 生效范围     | 仅白名单应用 | 只在需要的 App 里检测，最省电；需要全局使用时选「全部应用」，相机类应用仍会跳过 |
-| 详细日志     | 关闭         | 排查问题时再打开；开启后只保留最近 24 小时，关闭即清除                          |
+| 设置项             | 默认值           | 建议                                                                            |
+| :----------------- | :--------------- | :------------------------------------------------------------------------------ |
+| 检测提前量         | 8 秒             | 可选 5 秒、8 秒或自定义 0～60 秒。相机启动慢、系统降亮过程很短的机型，适当调大  |
+| 灵敏度             | 标准：正脸并睁眼 | 「标准」要求正脸且睁眼；戴反光眼镜、睁眼识别不稳时可改「宽松」，只要求正脸      |
+| 单次最长保亮       | 30 分钟          | 建议保留，作为睡着、忘关等极端情况下的兜底；可自定义或设为无限制                |
+| 充电时不计保亮上限 | 关闭             | 经常插电在桌面支架长时间阅读可开启；拔电后自动恢复上限保护，转头离开仍正常熄屏  |
+| 生效范围           | 仅白名单应用     | 只在需要的 App 里检测，最省电；需要全局使用时选「全部应用」，相机类应用仍会跳过 |
+| 省电模式暂停       | 开启             | 系统开启省电模式时自动让出前摄与保亮，兼顾续航                                  |
+| 低电量暂停阈值     | 低于 15%         | 未充电且电量不高于阈值时暂停保亮；充电中自动恢复                                |
+| 手机倒扣时暂停     | 开启             | 常规使用保持开启；常平躺举手机仰视阅读时可在微光环境下关闭                      |
+| 详细日志           | 关闭             | 排查问题时再打开；开启后只保留最近 24 小时，关闭即清除                          |
 
 ## 隐私与安全
 
@@ -153,7 +159,7 @@ GazeKeep 不常开相机，而是跟着系统的熄屏倒计时走：
 - **唯一的预览**：相机画面只出现在你主动打开的自检向导页，离开页面立即释放。
 - **日志只记结果**：诊断日志默认关闭，只记录时间、前台应用包名、判定结果、跳过原因、后端与耗时，不记录图像、人脸位置、角度或概率。
 
-完整边界见[隐私与安全](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/product.md#隐私与安全红线)。
+完整边界见[隐私与安全](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/product.md#隐私与安全红线)。
 
 ## 项目结构与技术栈
 
@@ -168,12 +174,12 @@ GazeKeep 不常开相机，而是跟着系统的熄屏倒计时走：
 | `apps/web`           | 基于 Astro、Tailwind CSS 与 Three.js 的中英双语官网            |
 | `scripts/repo-tools` | 文档、提交与发布相关的仓库工具                                 |
 
-主要依赖：Kotlin、Compose Multiplatform、[miuix](https://github.com/compose-miuix-ui/miuix)、AndroidX CameraX、[ML Kit Face Detection](https://developers.google.com/ml-kit/vision/face-detection)、[Shizuku API](https://github.com/RikkaApps/Shizuku-API)、[libxposed API](https://github.com/libxposed/api)。架构说明见[Android 与 KMP 架构](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/architecture/app.md)及[三大保亮后端架构](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/architecture/backends.md)。
+主要依赖：Kotlin、Compose Multiplatform、[miuix](https://github.com/compose-miuix-ui/miuix)、AndroidX CameraX、[ML Kit Face Detection](https://developers.google.com/ml-kit/vision/face-detection)、[Shizuku API](https://github.com/RikkaApps/Shizuku-API)、[libxposed API](https://github.com/libxposed/api)。架构说明见[Android 与 KMP 架构](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/architecture/app.md)及[三大保亮后端架构](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/architecture/backends.md)。
 
 ## 当前状态
 
 - 端上检测、三种后端、门控、界面、参数配置与两步自检均已实现，正式签名安装包通过 [GitHub Releases](https://github.com/IceTeacher/GazeKeep/releases) 发布。
-- 实机验证目前以 Xiaomi 12 Pro（HyperOS 2 / Android 14）为主，其他 ROM 与 Android 版本上的相机、传感器、后台限制和权限异常仍待补测；已知缺口与验收记录见[任务清单](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/plans/todo.md)。
+- 实机验证目前以 Xiaomi 12 Pro（HyperOS 2 / Android 14）为主，其他 ROM 与 Android 版本上的相机、传感器、后台限制和权限异常仍待补测；已知缺口与验收记录见[任务清单](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/plans/todo.md)。
 
 ## 问题反馈与参与开发
 
@@ -184,9 +190,9 @@ GazeKeep 不常开相机，而是跟着系统的熄屏倒计时走：
 pnpm --filter @gazekeep/app exec ./gradlew :android:assembleDebug
 ```
 
-- **文档**：完整构建、工具链与测试验收矩阵见[开发、测试与发布](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/development.md)，全部文档导航见[文档导航](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/docs/index.md)。
+- **文档**：完整构建、工具链与测试验收矩阵见[开发、测试与发布](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/development.md)，全部文档导航见[文档导航](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/docs/index.md)。
 - **延伸阅读**：[为你的 Android 设备补齐注视保亮功能 —— GazeKeep 使用指南与原理解析](https://www.rainafter.cn/posts/%E4%B8%BA%E4%BD%A0%E7%9A%84-android-%E8%AE%BE%E5%A4%87%E8%A1%A5%E9%BD%90%E6%B3%A8%E8%A7%86%E4%BF%9D%E4%BA%AE%E5%8A%9F%E8%83%BD--gazekeep-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/)。
 
 ## 开源协议
 
-本项目采用 [MIT 许可](https://github.com/IceTeacher/GazeKeep/blob/cd3e010428d864c7675ca732e229103633683c2c/LICENSE) 开源（内置第三方运行依赖声明见应用“关于”页或 `THIRD_PARTY_NOTICES.txt`）。
+本项目采用 [MIT 许可](https://github.com/IceTeacher/GazeKeep/blob/58f10e3ea6364595859901fb39434d7e511b4400/LICENSE) 开源（内置第三方运行依赖声明见应用“关于”页或 `THIRD_PARTY_NOTICES.txt`）。
